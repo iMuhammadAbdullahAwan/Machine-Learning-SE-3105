@@ -26,7 +26,7 @@ Three models trained on 60,000 MNIST images and tested on 10,000:
 
 ## Assignment: survival after stem cell transplant
 
-Also kept as its own project: [hct-survival-prediction](https://github.com/iMuhammadAbdullahAwan/Assignment_01_2022-SE-08_and_18).
+Also kept as its own project: [hct-survival-prediction](https://github.com/iMuhammadAbdullahAwan/hct-survival-prediction).
 
 ## Run it
 
